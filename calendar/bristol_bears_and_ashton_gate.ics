@@ -27,14 +27,14 @@ RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bcfc-live-bristol-city-vs-west-ham-united-20270101T150000@bristol-bears
- -calendar
-DTSTAMP:20270101T141533Z
-DTSTART;TZID=Europe/London:20270101T150000
-DTEND;TZID=Europe/London:20270101T165500
-SUMMARY:Bristol City vs West Ham United
-DESCRIPTION:Football - EFL Championship\nBristol City vs West Ham United\nK
- ick-off: Friday 01 January 2027 15:00
+UID:bcfc-live-bristol-city-vs-bolton-wanderers-20270123T150000@bristol-bear
+ s-calendar
+DTSTAMP:20270102T125049Z
+DTSTART;TZID=Europe/London:20270123T150000
+DTEND;TZID=Europe/London:20270123T165500
+SUMMARY:Bristol City vs Bolton Wanderers
+DESCRIPTION:Football - EFL Championship\nBristol City vs Bolton Wanderers\n
+ Kick-off: Saturday 23 January 2027 15:00
 LOCATION:Ashton Gate Stadium\, Ashton Road\, Bristol\, BS3 2EJ
 URL:https://www.bcfc.co.uk/fixtures/
 CATEGORIES:Football,Bristol City,EFL Championship

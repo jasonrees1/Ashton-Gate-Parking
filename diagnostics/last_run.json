@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-01T14:15:33.799849+00:00",
-  "run_id": "53150345597",
-  "run_url": "https://github.com/jasonrees1/Ashton-Gate-Parking/actions/runs/53150345597",
+  "timestamp": "2027-01-02T12:50:49.436669+00:00",
+  "run_id": "53299788588",
+  "run_url": "https://github.com/jasonrees1/Ashton-Gate-Parking/actions/runs/53299788588",
   "sources": {
     "bears_live": {
       "events": 0,
@@ -19,8 +19,8 @@
     },
     "bcfc_live": {
       "events": 1,
-      "weeks_fetched": 1,
-      "weeks_failed": 15
+      "weeks_fetched": 0,
+      "weeks_failed": 16
     },
     "bcfc_known": {
       "events": 0
